@@ -3,3 +3,5 @@
 > Awesome lists that for various reasons didn't make it into this repo
 
 - [WebTorrent Clones](https://github.com/DiegoRBaquero/awesome-webtorrent-clones) - Product clones using WebTorrent/WebRTC.
+- [Browser Extensions and Apps](https://github.com/vitalets/awesome-browser-extensions-and-apps) - A curated list of awesome resources for building browser extensions and apps.
+- [Smart TV](https://github.com/vitalets/awesome-smart-tv) - A curated list of awesome resources for building Smart TV apps.
